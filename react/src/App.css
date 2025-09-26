@@ -1,0 +1,81 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.movieList {
+  background-color: rgb(88, 114, 113);
+  margin: 5%;
+  border-radius: 10%;
+  font-weight: bold;
+  padding: 10px 20px 10px;
+  
+}
+
+.movieList p {
+  text-align: left;
+  color: rgb(34, 47, 49);
+  font-size: large;
+  border-bottom: rgb(34, 47, 49) 2px solid;
+}
+
+.movieList p span{
+  color: rgb(34, 47, 49);
+  font-size: large;
+}
+
+.button {
+  text-align: center;
+  font-size: medium;
+  color: #8dfad0aa;
+  border-color: #8dfad0aa;
+  border-width: 2px;
+}
+
+
+.input {
+  color: rgb(255, 255, 255);
+  font-size: large;
+  background-color: rgb(106, 170, 120);
+  padding:30px;
+  font-weight: bold;
+  border-color: rgb(255, 255, 255);
+  border-radius: 6px;
+  border-width: 4px;
+
+
+}
+
+.input .txt {
+   text-align: left;
+}
+
+.text {
+  height: 30px;
+  color: #000e01aa;
+  border-radius: 30px;
+  font-size: large;
+  border-color: #1100acaa;
+  border-width: 2px;
+}
+
+.genre , .genre_filter {
+    font-size: large;
+    height: 30px;
+    border-radius: 30px;
+    padding-left: 5px;
+    border-color: #00ff15aa;
+    color: #000000aa;
+    border-width: 2px;
+}
+
+.filter {
+  padding-top: 5%;
+  
+  span {
+    font-size: large;
+     color: #fffb00aa;
+     font-weight: bold;
+  }
+}
